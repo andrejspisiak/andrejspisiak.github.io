@@ -11,3 +11,8 @@ theme = "PaperMod"
   ShowShareButtons = true
   ShowPostNavLinks = true
   ShowToc = true
+
+[taxonomies]
+  category = "categories"
+  tag = "tags"
+  series = "series"
