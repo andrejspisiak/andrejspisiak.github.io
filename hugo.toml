@@ -1,7 +1,7 @@
 baseURL = "https://andrejspisiak.github.io/"
 title = "Andrej Spišiak"
 theme = "PaperMod"
-titleCaseStyle = "none"   # keep series/tag names as written
+titleCaseStyle = "none"   # tag/series page titles exactly as written; section titles come from content/<section>/_index.md
 
 [pagination]
   pagerSize = 10
