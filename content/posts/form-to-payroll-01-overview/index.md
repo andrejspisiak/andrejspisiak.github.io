@@ -1,7 +1,7 @@
 ---
 title: "From a candidate's form to payroll, without retyping"
-date: 2026-11-28T21:30:00+01:00
-draft: true
+date: 2026-11-28T21:10:00+01:00
+draft: false
 series: ["From form to payroll"]
 tags: ["automation", "power-automate", "sharepoint", "microsoft-forms", "hr", "payroll"]
 summary: "How a staffing agency stops retyping new hires' personal data: one form per client, a shared list with a human check, and a payroll import file built from it, plus what went wrong on the way."
