@@ -1,0 +1,57 @@
+/* ==========================================================================
+   Font experiments
+   Fonts are LOADED in layouts/partials/extend_head.html and SELECTED here.
+   To switch pairs: in both files, comment out pair A and uncomment another
+   pair with the same letter.
+     A. IBM Plex Sans + IBM Plex Mono  - technical, neutral, one family
+     B. Inter + JetBrains Mono         - modern product/SaaS look
+     C. Source Sans 3 + Source Code Pro - calm, readable long-form text
+     D. Atkinson Hyperlegible Next/Mono - maximum legibility
+     E. IBM Plex Mono everywhere        - strongly "developer" look
+   ========================================================================== */
+
+
+/* --- Active pair ---------------------------------------------------------- */
+
+/* A */
+:root {
+    --body-font: 'IBM Plex Sans';
+    --mono-font: 'IBM Plex Mono';
+}
+
+/* B */
+/* :root {
+    --body-font: 'Inter';
+    --mono-font: 'JetBrains Mono';
+} */
+
+/* C */
+/* :root {
+    --body-font: 'Source Sans 3';
+    --mono-font: 'Source Code Pro';
+} */
+
+/* D */
+/* :root {
+    --body-font: 'Atkinson Hyperlegible Next';
+    --mono-font: 'Atkinson Hyperlegible Mono';
+} */
+
+/* E */
+/* :root {
+    --body-font: 'IBM Plex Mono';
+    --mono-font: 'IBM Plex Mono';
+} */
+
+
+/* --- Applied styles (leave as is) ---------------------------------------- */
+
+body {
+    font-family: var(--body-font), -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+
+code,
+pre,
+kbd {
+    font-family: var(--mono-font), ui-monospace, Menlo, Consolas, monospace;
+}
