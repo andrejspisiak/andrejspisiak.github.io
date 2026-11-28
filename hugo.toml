@@ -22,7 +22,7 @@ titleCaseStyle = "none"   # keep series/tag names as written
 [params.profileMode]
   enabled = true
   # title defaults to the site title
-  # subtitle = "TODO: one or two lines about you"
+  subtitle = "Technology leader and transformation driver with 20+ years of making complex, high-stakes initiatives work – across banking, IT transformation, and e-commerce."
   imageUrl = "images/profile.jpg"     # static/images/ (not assets/: PaperMod would shrink it to 150px and blur it on 2x screens)
   imageTitle = "Andrej Spišiak"
   imageWidth = 150
@@ -37,6 +37,9 @@ titleCaseStyle = "none"   # keep series/tag names as written
   [[params.profileMode.buttons]]
     name = "Tags"
     url = "/tags/"
+  [[params.profileMode.buttons]]
+    name = "About"
+    url = "/about/"
 
 [[params.socialIcons]]
   name = "github"
@@ -58,7 +61,7 @@ titleCaseStyle = "none"   # keep series/tag names as written
   name = "Tags"
   url = "/tags/"
   weight = 30
-# [[menu.main]]                # enable once content/about.md exists
-#   name = "About"
-#   url = "/about/"
-#   weight = 40
+[[menu.main]]
+  name = "About"
+  url = "/about/"
+  weight = 40
