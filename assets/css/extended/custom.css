@@ -103,3 +103,18 @@ pre,
 kbd {
     font-family: var(--mono-font), ui-monospace, Menlo, Consolas, monospace;
 }
+
+
+/* ==========================================================================
+   SVG figures (svg shortcode)
+   The SVGs keep a 24-unit inset on all sides; the frame turns that inset into
+   padding, so the figure lines up with the text column. Border colour follows
+   light/dark via --border. Remove this block to drop the frame.
+   ========================================================================== */
+
+.post-content .svg-figure {
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    overflow: hidden;
+    margin-bottom: 10px;   /* gap before the italic caption line */
+}

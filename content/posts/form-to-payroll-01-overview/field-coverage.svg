@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 190" width="100%" role="img" aria-labelledby="ftp-fc-title ftp-fc-desc" style="display:block;height:auto;max-width:100%;font-size:13px" xmlns:c2pa="http://c2pa.org/manifest">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 198" width="100%" role="img" aria-labelledby="ftp-fc-title ftp-fc-desc" style="display:block;height:auto;max-width:100%;font-size:13px" xmlns:c2pa="http://c2pa.org/manifest">
 <title id="ftp-fc-title">About a third of a new hire's payroll record fills itself</title>
 <desc id="ftp-fc-desc">Stacked bar of the 75 fields in the payroll new-hire import, by where the value comes from: about 25 fields (33%) automatically from the form and the ATS; about 15 fields (20%) are per-client constants; about 35 fields (47%) are manual or come from the client order. Counts are judged estimates.</desc>
 <style>
