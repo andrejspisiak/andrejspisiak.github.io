@@ -44,6 +44,54 @@
 } */
 
 
+/* ==========================================================================
+   Background experiments (light mode only, dark mode is unchanged)
+   Keep exactly ONE block below uncommented.
+     1. Flexoki Paper    #FFFCF0 - barely warm, closest to white
+     2. Rosé Pine Dawn   #FAF4ED - soft warm beige
+     3. Solarized Light  #FDF6E3 - classic editor beige, the strongest here
+     4. One Light        #FAFAFA - neutral off-white, no warmth (for comparison)
+   --theme  = page background      --entry = post cards
+   --code-bg = inline code + list page background   --border/--tertiary = lines
+   ========================================================================== */
+
+/* 1. Flexoki Paper (ACTIVE) */
+:root {
+    --theme: #FFFCF0;
+    --entry: #FFFCF0;
+    --code-bg: #F2F0E5;
+    --border: #E6E4D9;
+    --tertiary: #DAD8CE;
+}
+
+/* 2. Rosé Pine Dawn */
+/* :root {
+    --theme: #FAF4ED;
+    --entry: #FFFAF3;
+    --code-bg: #F2E9E1;
+    --border: #EAE2DA;
+    --tertiary: #DFDAD9;
+} */
+
+/* 3. Solarized Light */
+/* :root {
+    --theme: #FDF6E3;
+    --entry: #FDF6E3;
+    --code-bg: #EEE8D5;
+    --border: #E6DFC9;
+    --tertiary: #D9D2BC;
+} */
+
+/* 4. One Light */
+/* :root {
+    --theme: #FAFAFA;
+    --entry: #FFFFFF;
+    --code-bg: #F0F0F1;
+    --border: #E5E5E6;
+    --tertiary: #D4D4D5;
+} */
+
+
 /* --- Applied styles (leave as is) ---------------------------------------- */
 
 body {
