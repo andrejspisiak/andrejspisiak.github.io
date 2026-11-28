@@ -1,0 +1,13 @@
+{{- /*
+  Inline an SVG from the page bundle so it follows the theme (light/dark, background):
+    {{< svg "data-flow.svg" >}}
+  The SVG styles its colours with PaperMod CSS variables (var(--primary), var(--secondary),
+  var(--entry), var(--code-bg), var(--tertiary)) and carries its own <title>/<desc> for screen readers.
+  Prefix class names and ids inside each SVG (e.g. "ftp-df-") — inline <style> applies page-wide.
+*/ -}}
+{{- $src := .Get 0 -}}
+{{- with .Page.Resources.Get $src -}}
+<div class="svg-figure">{{ .Content | safeHTML }}</div>
+{{- else -}}
+{{- errorf "svg shortcode: %q not found in page bundle of %s" $src $.Page.File.Path -}}
+{{- end -}}
