@@ -1,6 +1,7 @@
 baseURL = "https://andrejspisiak.github.io/"
 title = "Andrej Spišiak"
 theme = "PaperMod"
+titleCaseStyle = "none"   # keep series/tag names as written
 
 [pagination]
   pagerSize = 10
@@ -16,3 +17,48 @@ theme = "PaperMod"
   category = "categories"
   tag = "tags"
   series = "series"
+
+# --- Home page: profile mode ------------------------------------------------
+[params.profileMode]
+  enabled = true
+  # title defaults to the site title
+  # subtitle = "TODO: one or two lines about you"
+  imageUrl = "images/profile.jpg"     # static/images/ (not assets/: PaperMod would shrink it to 150px and blur it on 2x screens)
+  imageTitle = "Andrej Spišiak"
+  imageWidth = 150
+  imageHeight = 150
+
+  [[params.profileMode.buttons]]
+    name = "Posts"
+    url = "/posts/"
+  [[params.profileMode.buttons]]
+    name = "Series"
+    url = "/series/"
+  [[params.profileMode.buttons]]
+    name = "Tags"
+    url = "/tags/"
+
+[[params.socialIcons]]
+  name = "github"
+  url = "https://github.com/andrejspisiak"
+[[params.socialIcons]]
+  name = "linkedin"
+  url = "https://www.linkedin.com/in/andrejspisiak/"
+
+# --- Header menu -----------------------------------------------------------
+[[menu.main]]
+  name = "Posts"
+  url = "/posts/"
+  weight = 10
+[[menu.main]]
+  name = "Series"
+  url = "/series/"
+  weight = 20
+[[menu.main]]
+  name = "Tags"
+  url = "/tags/"
+  weight = 30
+# [[menu.main]]                # enable once content/about.md exists
+#   name = "About"
+#   url = "/about/"
+#   weight = 40
