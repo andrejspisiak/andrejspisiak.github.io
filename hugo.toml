@@ -1,5 +1,5 @@
 baseURL = "https://andrejspisiak.github.io/"
-title = "My Blog"
+title = "Andrej Spišiak"
 theme = "PaperMod"
 
 [pagination]
