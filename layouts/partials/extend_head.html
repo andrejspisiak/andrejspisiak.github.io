@@ -1,11 +1,23 @@
 {{- /*
-  Font experiments: keep exactly ONE <link> below uncommented.
-  The matching font names are set in assets/css/extended/custom.css (same letter).
+  Fonts: IBM Plex in three roles (selected in assets/css/extended/custom.css):
+    Serif = text, Sans = headings + site interface, Mono = code.
+  Per-post typography by audience (front matter `audience:`):
+    exec (or no field) = Serif text, Sans headings  -> Part 1 overviews, default
+    eng                = Sans text, Serif headings  -> deep dives
 */ -}}
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=IBM+Plex+Serif:ital,wght@0,400;0,600;0,700;1,400&family=IBM+Plex+Mono:wght@400;600&display=swap">
 
-{{- /* A. IBM Plex Sans + IBM Plex Mono (ACTIVE) */}}
+{{- if eq .Params.audience "eng" }}
+<style>:root { --text-font: var(--sans-font); --heading-font: var(--serif-font); }</style>
+{{- end }}
+
+{{- /*
+  Earlier font experiments (not active), kept for reference. Font names for each
+  letter are in custom.css under "Earlier font experiments".
+*/ -}}
+{{- /* A. IBM Plex Sans + IBM Plex Mono */}}
 <!-- <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,600;1,400&family=IBM+Plex+Mono:wght@400;600&display=swap"> -->
 
 {{- /* B. Inter + JetBrains Mono */}}
@@ -18,4 +30,4 @@
 <!-- <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:ital,wght@0,400;0,600;1,400&family=Atkinson+Hyperlegible+Mono:wght@400;600&display=swap"> -->
 
 {{- /* E. IBM Plex Serif + IBM Plex Mono */}}
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Serif:ital,wght@0,400;0,600;1,400&family=IBM+Plex+Mono:wght@400;600&display=swap">
+<!-- <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Serif:ital,wght@0,400;0,600;1,400&family=IBM+Plex+Mono:wght@400;600&display=swap"> -->

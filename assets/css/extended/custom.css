@@ -1,46 +1,21 @@
 /* ==========================================================================
-   Font experiments
-   Fonts are LOADED in layouts/partials/extend_head.html and SELECTED here.
-   To switch pairs: in both files, comment out pair A and uncomment another
-   pair with the same letter.
-     A. IBM Plex Sans + IBM Plex Mono  - technical, neutral, one family
-     B. Inter + JetBrains Mono         - modern product/SaaS look
-     C. Source Sans 3 + Source Code Pro - calm, readable long-form text
-     D. Atkinson Hyperlegible Next/Mono - maximum legibility
-     E. IBM Plex Serif + IBM Plex Mono - bookish, editorial, same family as A
+   Typography: IBM Plex in three roles
+   Fonts are LOADED in layouts/partials/extend_head.html.
+     --text-font    running text            (Serif by default = exec posts)
+     --heading-font headings, titles        (Sans by default)
+     --ui-font      header, menu, ToC, tags, home buttons, footer, figures - always Sans
+     --mono-font    code
+   A post with `audience: eng` swaps text and heading fonts (set in extend_head.html).
    ========================================================================== */
 
-
-/* --- Active pair ---------------------------------------------------------- */
-
-/* A */
-/* :root {
-    --body-font: 'IBM Plex Sans';
-    --mono-font: 'IBM Plex Mono';
-} */
-
-/* B */
-/* :root {
-    --body-font: 'Inter';
-    --mono-font: 'JetBrains Mono';
-} */
-
-/* C */
-/* :root {
-    --body-font: 'Source Sans 3';
-    --mono-font: 'Source Code Pro';
-} */
-
-/* D */
-/* :root {
-    --body-font: 'Atkinson Hyperlegible Next';
-    --mono-font: 'Atkinson Hyperlegible Mono';
-} */
-
-/* E */
 :root {
-    --body-font: 'IBM Plex Serif';
+    --sans-font: 'IBM Plex Sans';
+    --serif-font: 'IBM Plex Serif';
     --mono-font: 'IBM Plex Mono';
+
+    --text-font: var(--serif-font);
+    --heading-font: var(--sans-font);
+    --ui-font: var(--sans-font);
 }
 
 
@@ -95,7 +70,24 @@
 /* --- Applied styles (leave as is) ---------------------------------------- */
 
 body {
-    font-family: var(--body-font), -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: var(--text-font), Georgia, 'Times New Roman', serif;
+}
+
+h1, h2, h3, h4, h5, h6,
+.post-title,
+.entry-header,
+.profile h1 {
+    font-family: var(--heading-font), -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+
+.header,
+.toc,
+.post-tags,
+.terms-tags,
+.profile .buttons,
+.footer,
+.svg-figure {
+    font-family: var(--ui-font), -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
 }
 
 code,
@@ -118,3 +110,45 @@ kbd {
     overflow: hidden;
     margin-bottom: 10px;   /* gap before the italic caption line */
 }
+
+/* ==========================================================================
+   Earlier font experiments
+   Earlier pair experiments, not active (the IBM Plex trio above replaced them).
+   Their <link> tags are kept commented in layouts/partials/extend_head.html.
+     A. IBM Plex Sans + IBM Plex Mono  - technical, neutral, one family
+     B. Inter + JetBrains Mono         - modern product/SaaS look
+     C. Source Sans 3 + Source Code Pro - calm, readable long-form text
+     D. Atkinson Hyperlegible Next/Mono - maximum legibility
+     E. IBM Plex Serif + IBM Plex Mono - bookish, editorial, same family as A
+   ========================================================================== */
+
+
+/* A */
+/* :root {
+    --body-font: 'IBM Plex Sans';
+    --mono-font: 'IBM Plex Mono';
+} */
+
+/* B */
+/* :root {
+    --body-font: 'Inter';
+    --mono-font: 'JetBrains Mono';
+} */
+
+/* C */
+/* :root {
+    --body-font: 'Source Sans 3';
+    --mono-font: 'Source Code Pro';
+} */
+
+/* D */
+/* :root {
+    --body-font: 'Atkinson Hyperlegible Next';
+    --mono-font: 'Atkinson Hyperlegible Mono';
+} */
+
+/* E */
+/* :root {
+    --body-font: 'IBM Plex Serif';
+    --mono-font: 'IBM Plex Mono';
+} */
