@@ -7,7 +7,7 @@
      B. Inter + JetBrains Mono         - modern product/SaaS look
      C. Source Sans 3 + Source Code Pro - calm, readable long-form text
      D. Atkinson Hyperlegible Next/Mono - maximum legibility
-     E. IBM Plex Mono everywhere        - strongly "developer" look
+     E. IBM Plex Serif + IBM Plex Mono - bookish, editorial, same family as A
    ========================================================================== */
 
 
@@ -39,7 +39,7 @@
 
 /* E */
 /* :root {
-    --body-font: 'IBM Plex Mono';
+    --body-font: 'IBM Plex Serif';
     --mono-font: 'IBM Plex Mono';
 } */
 
