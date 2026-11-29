@@ -14,10 +14,10 @@
 /* --- Active pair ---------------------------------------------------------- */
 
 /* A */
-:root {
+/* :root {
     --body-font: 'IBM Plex Sans';
     --mono-font: 'IBM Plex Mono';
-}
+} */
 
 /* B */
 /* :root {
@@ -38,10 +38,10 @@
 } */
 
 /* E */
-/* :root {
+:root {
     --body-font: 'IBM Plex Serif';
     --mono-font: 'IBM Plex Mono';
-} */
+}
 
 
 /* ==========================================================================
