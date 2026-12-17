@@ -68,7 +68,7 @@
 
 /* 5. Manual Experiments */
 :root {
-    --theme: #FAF9F5;
+    --theme: /*#FAF9F5;*/ #FCFCF9;
     --entry: #FFFFFF;
     --code-bg: #F0F0F1;
     --border: #E5E5E6;
