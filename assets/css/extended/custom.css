@@ -40,13 +40,13 @@
 } */
 
 /* 2. Rosé Pine Dawn */
- :root {
+/* :root {
     --theme: #FAF4ED;
     --entry: #FFFAF3;
     --code-bg: #F2E9E1;
     --border: #EAE2DA;
     --tertiary: #DFDAD9;
-} 
+} */
 
 /* 3. Solarized Light */
 /* :root {
@@ -66,6 +66,14 @@
     --tertiary: #D4D4D5;
 } */
 
+/* 5. Manual Experiments */
+:root {
+    --theme: #FAF9F5;
+    --entry: #FFFFFF;
+    --code-bg: #F0F0F1;
+    --border: #E5E5E6;
+    --tertiary: #D4D4D5;
+} 
 
 /* --- Applied styles (leave as is) ---------------------------------------- */
 
