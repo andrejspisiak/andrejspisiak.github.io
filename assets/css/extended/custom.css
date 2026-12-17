@@ -31,22 +31,22 @@
    ========================================================================== */
 
 /* 1. Flexoki Paper (ACTIVE) */
-:root {
+/* :root {
     --theme: #FFFCF0;
     --entry: #FFFCF0;
     --code-bg: #F2F0E5;
     --border: #E6E4D9;
     --tertiary: #DAD8CE;
-}
+} */
 
 /* 2. Rosé Pine Dawn */
-/* :root {
+ :root {
     --theme: #FAF4ED;
     --entry: #FFFAF3;
     --code-bg: #F2E9E1;
     --border: #EAE2DA;
     --tertiary: #DFDAD9;
-} */
+} 
 
 /* 3. Solarized Light */
 /* :root {
